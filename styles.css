@@ -20,6 +20,9 @@ body {
     /* TODO: Add align-items: center to center items vertically */
     padding: 1rem 2rem;
     background-color: #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .logo {
@@ -32,6 +35,8 @@ body {
     /* TODO: Add display: flex to make this a flex container */
     /* TODO: Add gap property (try 2rem) for spacing between links */
     list-style: none;
+    display: flex;
+    gap: 2rem;
 }
 
 .nav-links a {
@@ -40,10 +45,12 @@ body {
     padding: 0.5rem 1rem;
     border-radius: 4px;
     /* TODO: Add transition property for smooth hover effects */
+    transition: 500ms;
 }
 
 .nav-links a:hover {
     /* TODO: Add background-color for hover state */
+    background-color: #835aae;
 }
 
 /* ===========================================
@@ -58,6 +65,9 @@ body {
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     color: white;
     text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .hero-content h1 {
@@ -79,8 +89,11 @@ body {
     font-size: 1rem;
     cursor: pointer;
     /* TODO: Add transition property for smooth hover effects */
+    transition: 500ms;
 }
 
 .cta-button:hover {
     /* TODO: Add background-color for hover state (try #ff5252) */
+    background-color: #ff5252;
+    border: white solid 1px;
 }
